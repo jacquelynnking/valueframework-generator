@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:help.gong.io)",
+      "WebFetch(domain:www.claap.io)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.useparagon.com)",
+      "WebFetch(domain:gong.app.gong.io)",
+      "WebFetch(domain:integration.app)",
+      "WebFetch(domain:visioneers.gong.io)",
+      "WebFetch(domain:sentry.io)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "Bash(sips:*)",
+      "Bash(ls \"/Users/jacquelynnking/Desktop/\"*Screenshot*)",
+      "Bash(ls:*)",
+      "Bash(mdls:*)",
+      "Bash(xxd:*)",
+      "Bash(node:*)",
+      "Bash(npx @sentry/wizard@latest -i nextjs --saas --org sentry --project javascript-nextjs)",
+      "WebFetch(domain:docs.sentry.io)",
+      "Bash(lsof:*)",
+      "Bash(git init:*)",
+      "Bash(git branch:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

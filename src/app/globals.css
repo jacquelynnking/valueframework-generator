@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --sentry-purple: #362D59;
+  --sentry-violet: #7C3AED;
+  --sentry-pink: #E1567C;
+  --sentry-dark: #1F1535;
+  --sentry-light: #F8F7FC;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
